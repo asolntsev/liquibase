@@ -20,6 +20,7 @@ public class DoubleDataTypeSnowflake extends DoubleType {
 
     }
 
+    @Override
     public int getPriority() {
         return PrioritizedService.PRIORITY_DATABASE;
     }

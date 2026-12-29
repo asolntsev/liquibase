@@ -296,6 +296,7 @@ public class SnowflakeDatabase extends AbstractJdbcDatabase {
         return reservedWords;
     }
 
+    @Override
     public String getViewDefinition(CatalogAndSchema schema, String viewName) throws DatabaseException {
         String definition = super.getViewDefinition(schema, viewName);
         if (definition == null || definition.isEmpty()) {

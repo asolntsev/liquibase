@@ -25,6 +25,7 @@ public class CommandFailedException extends Exception implements ExitCodeExcepti
         return results;
     }
 
+    @Override
     public Integer getExitCode() {
         return exitCode;
     }
